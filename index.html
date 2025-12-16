@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Dr. Consulting | Aide Thèse & Soutien Scolaire Rabat Maroc</title>
+    <meta name="description" content="Expertise doctorale à Rabat : Aide à la rédaction de thèse, méthodologie de recherche, correction PFE et soutien scolaire (Collège/Lycée) au Maroc. Contactez un Docteur expert.">
+    <meta name="keywords" content="aide thèse rabat, correction mémoire maroc, méthodologie recherche, coaching soutenance rabat, soutien scolaire rabat, rédaction scientifique maroc, pfe, doctorat, master, collège lycée">
+    <meta name="author" content="Dr. Consulting">
+    <meta name="robots" content="index, follow">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Dr. Consulting",
+      "image": "logo.png",
+      "description": "Services d'aide à la recherche universitaire et soutien scolaire à Rabat, Maroc.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rabat",
+        "addressRegion": "Rabat-Salé-Kénitra",
+        "addressCountry": "MA"
+      },
+      "url": "https://votre-site.com",
+      "telephone": "+212664839395",
+      "email": "consultingdr@outlook.fr",
+      "priceRange": "$$"
+    }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* --- CSS (DESIGN) --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            line-height: 1.6; color: #333; 
+            scroll-behavior: smooth; 
+            background-color: #f9f9f9; 
+            transition: all 0.3s ease; 
+        }
+
+        body.rtl { font-family: 'Tajawal', sans-serif; direction: rtl; }
+
+        :root {
+            --primary: #0a2e52; /* Bleu Nuit */
+            --secondary: #c5a059; /* Or Mat */
+            --success: #27ae60; /* Vert Réussite */
+            --accent: #e7f1ff; 
+            --white: #ffffff;
+        }
+
+        /* Navigation */
+        .navbar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.5rem 5%; 
+            background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: fixed; width: 100%; top: 0; z-index: 1000;
+            height: 90px; 
+        }
+        
+        .logo-container { display: flex; align-items: center; }
+        .logo-img { height: 75px; width: auto; object-fit: contain; }
+        
+        .nav-actions { display: flex; align-items: center; gap: 15px; }
+
+        /* NOUVEAU : Mail dans la barre de menu */
+        .nav-mail-link {
+            color: var(--primary); font-size: 1.2rem; transition: 0.3s;
+            display: flex; align-items: center; gap: 5px; text-decoration: none; font-weight: 500;
+        }
+        .nav-mail-link:hover { color: var(--secondary); }
+        .nav-mail-text { font-size: 0.9rem; }
+
+        .lang-btn {
+            padding: 5px 15px; border: 1px solid var(--primary); background: transparent;
+            color: var(--primary); border-radius: 20px; cursor: pointer; font-weight: bold; transition: 0.3s; font-family: 'Tajawal', sans-serif;
+        }
+        .lang-btn:hover { background: var(--primary); color: #fff; }
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(10, 46, 82, 0.85), rgba(10, 46, 82, 0.7)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center; background-attachment: fixed;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: #fff;
+            padding-top: 90px;
+        }
+        .hero-content h1 { font-size: 2.8rem; margin-bottom: 1rem; line-height: 1.3; font-weight: 700; }
+        .hero-content p { font-size: 1.3rem; margin-bottom: 2rem; max-width: 800px; margin: 0 auto 30px; font-weight: 300; }
+        .btn-primary {
+            padding: 15px 35px; background: var(--secondary); color: #fff;
+            text-decoration: none; border-radius: 5px; font-weight: 600; text-transform: uppercase;
+            display: inline-block; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .btn-primary:hover { background: #b08d45; transform: translateY(-3px); }
+
+        /* Section Header */
+        .section-header { text-align: center; margin-bottom: 3rem; }
+        .section-header h2 { font-size: 2.2rem; color: var(--primary); }
+        .line { width: 80px; height: 4px; background: var(--secondary); margin: 10px auto; }
+        .services-section { padding: 6rem 10%; }
+
+        /* Styles Badges & Cartes */
+        .subtitle-badge { display: inline-block; background: var(--primary); color: #fff; padding: 5px 20px; border-radius: 20px; font-size: 1rem; margin-bottom: 30px; letter-spacing: 1px; }
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; margin-bottom: 5rem; }
+        .service-card-image { background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.1); transition: 0.3s; border-bottom: 5px solid var(--secondary); }
+        .service-card-image:hover { transform: translateY(-10px); }
+        .card-img-header { height: 200px; overflow: hidden; }
+        .card-img-header img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .service-card-image:hover .card-img-header img { transform: scale(1.1); }
+        .card-body { padding: 2rem; text-align: center; }
+        .card-body i { color: var(--secondary); font-size: 2.5rem; margin-bottom: 1rem; display: block;}
+        .card-body h3 { color: var(--primary); margin-bottom: 15px; font-size: 1.4rem; }
+
+        /* Style Scolaire */
+        .school-badge { display: inline-block; background: var(--success); color: #fff; padding: 12px 30px; border-radius: 50px; font-size: 1.2rem; font-weight: 700; margin-bottom: 30px; box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4); transform: scale(1.05); }
+        .support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem; }
+        .support-card { background: #fff; border-radius: 8px; padding: 20px; display: flex; align-items: flex-start; gap: 20px; border: 1px solid #eee; transition: 0.3s; position: relative; overflow: hidden; }
+        .support-card::before { content: ''; position: absolute; left: 0; top: 0; height: 100%; width: 4px; background: var(--success); transition: 0.3s; }
+        body.rtl .support-card::before { left: auto; right: 0; }
+        .support-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); transform: translateY(-3px); }
+        .support-card:hover::before { width: 8px; }
+        .support-icon { background: #e8f8f5; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .support-icon i { color: var(--success); font-size: 1.2rem; }
+        .support-content h4 { color: var(--primary); margin-bottom: 5px; font-size: 1.1rem; }
+
+        /* Contact */
+        .contact-section { background: linear-gradient(rgba(10, 46, 82, 0.92), rgba(10, 46, 82, 0.92)), url('https://images.unsplash.com/photo-1557426272-fc759fdf7a8d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-attachment: fixed; padding: 6rem 10%; color: #fff; text-align: center; }
+        .contact-wrapper { max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.1); padding: 40px; border-radius: 10px; backdrop-filter: blur(5px); }
+        
+        /* Email Gros Style */
+        .email-display {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            margin-bottom: 30px; background: rgba(255,255,255,0.2); padding: 10px 20px; border-radius: 50px;
+            color: #fff; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: 0.3s; border: 1px solid rgba(255,255,255,0.3);
+        }
+        .email-display:hover { background: #fff; color: var(--primary); }
+
+        form input, form select, form textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: none; border-radius: 5px; font-family: inherit; }
+        .btn-submit { width: 100%; padding: 15px; background: var(--secondary); border: none; color: #fff; font-size: 1.1rem; cursor: pointer; border-radius: 5px; font-weight: bold; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 10px; }
+        .btn-submit:hover { background: #fff; color: var(--primary); }
+
+        .lang-ar { display: none; } 
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 100; display: flex; align-items: center; justify-content: center; text-decoration: none; animation: pulse 2s infinite; }
+        body.rtl .whatsapp-float { right: auto; left: 30px; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
+
+        @media (max-width: 768px) { 
+            .nav-mail-text { display: none; } /* Cache le texte du mail sur mobile, garde l'icône */
+            .hero h1 { font-size: 2rem; } .services-section { padding: 3rem 5%; } .support-grid { grid-template-columns: 1fr; } .navbar { height: 70px; } .logo-img { height: 50px; } 
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.png" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135810.png'" alt="Dr. Consulting Rabat Logo" class="logo-img">
+        </div>
+        
+        <div class="nav-actions">
+            <a href="mailto:consultingdr@outlook.com" class="nav-mail-link">
+                <i class="fas fa-envelope"></i>
+                <span class="nav-mail-text">consultingdr@outlook.com</span>
+            </a>
+
+            <button class="lang-btn" onclick="toggleLanguage()">Français / العربية</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="lang-fr">
+                <h1>Expertise Académique à Rabat & Maroc</h1>
+                <p>Accompagnement d'excellence par un Docteur : Aide Thèse, Mémoire et Soutien Scolaire (Collège/Lycée).</p>
+                <a href="#services" class="btn-primary">Voir les services</a>
+            </div>
+            <div class="lang-ar">
+                <h1>الخبرة الأكاديمية في الرباط والمغرب</h1>
+                <p>مرافقة متميزة من طرف دكتور : المساعدة في الأطروحات والبحوث والدعم المدرسي.</p>
+                <a href="#services" class="btn-primary">اكتشف خدماتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        
+        <div class="section-header">
+            <div class="lang-fr">
+                <h2>Services Universitaires & Scolaires</h2>
+                <div class="line"></div>
+                <p>Basé à Rabat, disponible partout au Maroc (En ligne & Présentiel).</p>
+            </div>
+            <div class="lang-ar">
+                <h2>خدمات جامعية ومدرسية</h2>
+                <div class="line"></div>
+                <p>مقرنا في الرباط، وخدماتنا متوفرة في كل المغرب (عن بعد وحضورياً).</p>
+            </div>
+        </div>
+
+        <div style="text-align:center;">
+            <span class="subtitle-badge lang-fr">Pôle Recherche (Licence / Master / Doctorat)</span>
+            <span class="subtitle-badge lang-ar">قطب البحث العلمي (إجازة / ماستر / دكتوراه)</span>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="service-card-image">
+                <div class="card-img-header"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Méthodologie Recherche Rabat"></div>
+                <div class="card-body">
+                    <i class="fas fa-brain"></i>
+                    <div class="lang-fr"><h3>Méthodologie de Recherche</h3><p>Assistance experte sur Rabat pour la problématique et la structuration de thèse.</p></div>
+                    <div class="lang-ar"><h3>منهجية البحث العلمي</h3><p>مساعدة متخصصة في الرباط لصياغة الإشكالية وهيكلة الأطروحة.</p></div>
+                </div>
+            </div>
+            <div class="service-card-image">
+                <div class="card-img-header"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Rédaction Scientifique Maroc"></div>
+                <div class="card-body">
+                    <i class="fas fa-pen-fancy"></i>
+                    <div class="lang-fr"><h3>Rédaction & Correction</h3><p>Aide à la rédaction de mémoire et correction de PFE au Maroc.</p></div>
+                    <div class="lang-ar"><h3>التحرير والتصحيح</h3><p>المساعدة في تحرير البحوث وتصحيح مشاريع التخرج في المغرب.</p></div>
+                </div>
+            </div>
+            <div class="service-card-image">
+                <div class="card-img-header"><img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Coaching Soutenance Rabat"></div>
+                <div class="card-body">
+                    <i class="fas fa-user-graduate"></i>
+                    <div class="lang-fr"><h3>Coaching Soutenance</h3><p>Préparation orale pour valider votre diplôme à Rabat ou ailleurs.</p></div>
+                    <div class="lang-ar"><h3>تدريب للمناقشة</h3><p>إعداد شفهي لضمان نيل الشهادة في الرباط أو أي مدينة أخرى.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align:center; margin-top: 80px; margin-bottom: 40px;">
+            <span class="school-badge lang-fr"><i class="fas fa-school" style="margin-right:10px;"></i> Pôle Collège & Lycée</span>
+            <span class="school-badge lang-ar"><i class="fas fa-school" style="margin-left:10px;"></i> قطب الإعدادي والثانوي</span>
+        </div>
+
+        <div class="support-grid">
+            <div class="support-card">
+                <div class="support-icon"><i class="fas fa-search"></i></div>
+                <div class="support-content">
+                    <div class="lang-fr"><h4>Aide aux Devoirs & Exposés</h4><p>Recherche documentaire pour collégiens et lycéens.</p></div>
+                    <div class="lang-ar"><h4>المساعدة في الواجبات والعروض</h4><p>بحث وثائقي لتلاميذ الإعدادي والثانوي.</p></div>
+                </div>
+            </div>
+             <div class="support-card">
+                <div class="support-icon"><i class="fas fa-language"></i></div>
+                <div class="support-content">
+                    <div class="lang-fr"><h4>Traduction (FR/AR/EN)</h4><p>Service de traduction académique rapide.</p></div>
+                    <div class="lang-ar"><h4>الترجمة (فرنسي/عربي/إنجليزي)</h4><p>خدمة ترجمة أكاديمية سريعة.</p></div>
+                </div>
+            </div>
+            <div class="support-card">
+                <div class="support-icon"><i class="fas fa-laptop-code"></i></div>
+                <div class="support-content">
+                    <div class="lang-fr"><h4>PowerPoint Professionnel</h4><p>Création de slides modernes et impactantes.</p></div>
+                    <div class="lang-ar"><h4>بوربوينت احترافي</h4><p>تصميم شرائح عرض حديثة ومؤثرة.</p></div>
+                </div>
+            </div>
+            <div class="support-card">
+                <div class="support-icon"><i class="fas fa-file-contract"></i></div>
+                <div class="support-content">
+                    <div class="lang-fr"><h4>Orientation & Lettres</h4><p>Rédaction CV et lettres de motivation.</p></div>
+                    <div class="lang-ar"><h4>التوجيه والرسائل</h4><p>تحرير السير الذاتية ورسائل التحفيز.</p></div>
+                </div>
+            </div>
+            <div class="support-card">
+                <div class="support-icon"><i class="fas fa-book-open"></i></div>
+                <div class="support-content">
+                    <div class="lang-fr"><h4>Mise en page</h4><p>Formatage Word impeccable de vos rapports.</p></div>
+                    <div class="lang-ar"><h4>تنسيق البحوث</h4><p>تنسيق وورد متقن لتقاريركم.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-wrapper">
+            <h2 class="lang-fr">Contact & Devis (Rabat/Maroc)</h2>
+            <h2 class="lang-ar">تواصل وطلب عرض (الرباط/المغرب)</h2>
+            
+            <p class="lang-fr" style="color:#eee; margin-bottom:20px;">Réponse rapide via WhatsApp ou Email.</p>
+            <p class="lang-ar" style="color:#eee; margin-bottom:20px;">رد سريع عبر الواتساب أو البريد الإلكتروني.</p>
+            
+            <a href="mailto:consultingdr@outlook.com" class="email-display">
+                <i class="fas fa-envelope"></i> consultingdr@outlook.com
+            </a>
+            
+            <form id="contactForm">
+                <input type="text" id="userName" placeholder="Votre Nom / الإسم الكامل" required>
+                <select id="userService" required>
+                    <option value="" disabled selected>-- Service Demandé --</option>
+                    <optgroup label="Université (Rabat/Maroc)">
+                        <option value="Méthodologie Recherche">Méthodologie / منهجية البحث</option>
+                        <option value="Rédaction Scientifique">Rédaction / التحرير العلمي</option>
+                        <option value="Coaching Soutenance">Coaching Soutenance / تدريب المناقشة</option>
+                    </optgroup>
+                    <optgroup label="Scolaire & Technique">
+                        <option value="Recherche Documentaire">Exposé & Recherche / بحث وعروض</option>
+                        <option value="Traduction & Résumés">Traduction / ترجمة وتلخيص</option>
+                        <option value="PowerPoint">PowerPoint / بوربوينت</option>
+                        <option value="Candidature & CV">Orientation & Lettre / توجيه ورسائل</option>
+                    </optgroup>
+                </select>
+                <textarea id="userMessage" rows="4" placeholder="Détails (Ville, Niveau, Délai...) / تفاصيل..." required></textarea>
+                <button type="submit" class="btn-submit"><i class="fab fa-whatsapp"></i> <span class="lang-fr">Envoyer sur WhatsApp</span><span class="lang-ar">إرسال عبر واتساب</span></button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p style="color:#888;">
+            &copy; 2024 Dr. Consulting Rabat. 
+            <span class="lang-fr">Services éducatifs au Maroc.</span>
+            <span class="lang-ar">خدمات تعليمية في المغرب.</span>
+            <br>
+            <a href="mailto:consultingdr@outlook.com" style="color: #888; text-decoration: underline;">consultingdr@outlook.com</a>
+        </p>
+    </footer>
+
+    <a href="https://wa.me/212664839395" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function toggleLanguage() {
+            const body = document.body;
+            const frElements = document.querySelectorAll('.lang-fr');
+            const arElements = document.querySelectorAll('.lang-ar');
+            const isFr = frElements[0].style.display !== 'none';
+            if (isFr) {
+                frElements.forEach(el => el.style.display = 'none');
+                arElements.forEach(el => el.style.display = 'block');
+                body.classList.add('rtl');
+                document.getElementById('userName').placeholder = "الإسم الكامل";
+                document.getElementById('userMessage').placeholder = "تفاصيل الطلب (المدينة، المستوى، الأجل...)";
+            } else {
+                frElements.forEach(el => el.style.display = 'block');
+                arElements.forEach(el => el.style.display = 'none');
+                body.classList.remove('rtl');
+                document.getElementById('userName').placeholder = "Votre Nom";
+                document.getElementById('userMessage').placeholder = "Détails (Ville, Niveau, Délai...)";
+            }
+        }
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('userName').value;
+            const service = document.getElementById('userService').value;
+            const message = document.getElementById('userMessage').value;
+            const finalMessage = `*Contact Site Web (Rabat)* %0A👤 Nom : ${name} %0A📚 Service : *${service}* %0A📝 Message : ${message}`;
+            const myPhoneNumber = "212664839395"; 
+            window.open(`https://wa.me/${myPhoneNumber}?text=${finalMessage}`, '_blank');
+        });
+        document.querySelectorAll('.lang-ar').forEach(el => el.style.display = 'none');
+    </script>
+</body>
+</html>
